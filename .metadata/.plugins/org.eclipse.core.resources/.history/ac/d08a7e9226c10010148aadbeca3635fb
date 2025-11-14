@@ -1,0 +1,52 @@
+package Basic.demo;
+
+import stringdemo.password;
+
+/*public class GreateTwoNo {
+	public static void main(String args[]) {
+		int a=12,b=10;
+		
+		if(a>b)
+		{
+			System.out.println("a is grater");
+		}
+		else {
+			System.out.println("b is grater");
+		}
+	}
+
+}*/
+
+
+class Login
+{
+	public static void main(String args[]) {
+		String st="sneha";
+		String st1="123";
+		
+		Object username;
+		try {
+			try {
+				try {
+					if(username.equals("sneha") && password.equals("123")) 
+					{
+						System.out.println("login successful");
+					}
+					else
+					{
+						System.out.println("invalid creadiatial");
+					}
+				} catch (Exception e) {
+					// TODO Auto-generated catch block
+					e.printStackTrace();
+				}
+			} catch (Exception e) {
+				// TODO Auto-generated catch block
+				e.printStackTrace();
+			}
+		} catch (Exception e) {
+			// TODO Auto-generated catch block
+			e.printStackTrace();
+		}
+	}
+	}
